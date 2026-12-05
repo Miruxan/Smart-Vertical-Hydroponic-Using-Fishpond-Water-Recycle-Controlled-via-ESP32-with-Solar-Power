@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Hydroponic App</string>
+    <string name="ph">PH</string>
+</resources>

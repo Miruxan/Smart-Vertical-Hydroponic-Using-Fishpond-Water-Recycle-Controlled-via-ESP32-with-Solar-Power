@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "681792410889",
+    "firebase_url": "https://esp32-kojek-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "esp32-kojek",
+    "storage_bucket": "esp32-kojek.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:681792410889:android:21f9da40d8b9f58071efd8",
+        "android_client_info": {
+          "package_name": "com.example.hydroponicapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "681792410889-4rfo5s793ekuthd3skf179hrfsd9k2gf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDETkp9PGIemkxFbJska8wjqLLNwsxoobE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "681792410889-4rfo5s793ekuthd3skf179hrfsd9k2gf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
